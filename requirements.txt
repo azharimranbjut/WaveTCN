@@ -1,0 +1,7 @@
+numpy>=2.0
+scipy>=1.11
+# The SVM baseline uses SVC(probability=True), which scikit-learn 1.11 removes
+scikit-learn>=1.4,<1.11
+PyWavelets>=1.5
+torch>=2.2
+matplotlib>=3.8

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the WaveTCN paper."
+type: software
+title: "WaveTCN: code and synthetic covert timing channel benchmark"
+abstract: >-
+  Code, synthetic datasets and results for WaveTCN, a wavelet-guided temporal
+  convolutional network that detects cautious covert timing channels from
+  windows of inter-packet delays. The repository contains the five benchmark
+  datasets (stream lengths 32 to 512, 4000 streams each) and the ablation
+  dataset in NumPy and CSV formats, the generator that recreates them from
+  their seeds, and the code and raw results of every experiment in the paper.
+authors:
+  - family-names: Fayyaz
+    given-names: Asim Ali
+  - family-names: Kefayat
+    given-names: Kashif
+  - family-names: Alshammari
+    given-names: Ahmad
+  - family-names: Fotouhi
+    given-names: Hossein
+  - family-names: Imran
+    given-names: Azhar
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/azharimranbjut/WaveTCN"

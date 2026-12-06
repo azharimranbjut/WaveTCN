@@ -1,0 +1,8 @@
+# Versions used for the independent re-run of 2 December 2026 (CPU, one thread),
+# with Python 3.13.18. Install them with: pip install -r environment-tested.txt
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+PyWavelets==1.10.0  # this build reports 1.8.0 in pywt.__version__
+torch==2.15.0
+matplotlib==3.11.2
