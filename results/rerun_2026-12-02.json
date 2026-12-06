@@ -1,0 +1,233 @@
+{
+ "per_length": {
+  "64": {
+   "WaveTCN": {
+    "acc": 74.83,
+    "prec": 74.46,
+    "rec": 72.13,
+    "f1": 73.27,
+    "auc": 82.46
+   },
+   "1D-CNN": {
+    "acc": 73.67,
+    "prec": 72.95,
+    "rec": 71.43,
+    "f1": 72.18,
+    "auc": 81.11
+   },
+   "LSTM-CNN": {
+    "acc": 70.83,
+    "prec": 71.37,
+    "rec": 65.16,
+    "f1": 68.12,
+    "auc": 76.05
+   },
+   "LSTM": {
+    "acc": 65.17,
+    "prec": 61.68,
+    "rec": 71.78,
+    "f1": 66.34,
+    "auc": 71.66
+   }
+  },
+  "128": {
+   "WaveTCN": {
+    "acc": 85.83,
+    "prec": 85.66,
+    "rec": 83.51,
+    "f1": 84.57,
+    "auc": 94.1
+   },
+   "1D-CNN": {
+    "acc": 82.83,
+    "prec": 79.53,
+    "rec": 84.95,
+    "f1": 82.15,
+    "auc": 91.27
+   },
+   "LSTM-CNN": {
+    "acc": 82.17,
+    "prec": 79.86,
+    "rec": 82.44,
+    "f1": 81.13,
+    "auc": 88.42
+   },
+   "LSTM": {
+    "acc": 50.33,
+    "prec": 46.33,
+    "rec": 43.01,
+    "f1": 44.61,
+    "auc": 51.36
+   }
+  },
+  "256": {
+   "WaveTCN": {
+    "acc": 93.0,
+    "prec": 92.26,
+    "rec": 94.6,
+    "f1": 93.42,
+    "auc": 98.3
+   },
+   "1D-CNN": {
+    "acc": 90.0,
+    "prec": 90.73,
+    "rec": 90.16,
+    "f1": 90.45,
+    "auc": 97.15
+   },
+   "LSTM-CNN": {
+    "acc": 84.5,
+    "prec": 85.81,
+    "rec": 84.44,
+    "f1": 85.12,
+    "auc": 91.29
+   }
+  },
+  "512": {
+   "WaveTCN": {
+    "acc": 97.67,
+    "prec": 99.64,
+    "rec": 95.45,
+    "f1": 97.5,
+    "auc": 99.91
+   },
+   "1D-CNN": {
+    "acc": 97.17,
+    "prec": 94.98,
+    "rec": 99.3,
+    "f1": 97.09,
+    "auc": 99.86
+   },
+   "LSTM-CNN": {
+    "acc": 85.0,
+    "prec": 83.79,
+    "rec": 84.97,
+    "f1": 84.38,
+    "auc": 93.67
+   }
+  },
+  "32": {
+   "LSTM-CNN": {
+    "acc": 63.0,
+    "prec": 63.52,
+    "rec": 53.82,
+    "f1": 58.27,
+    "auc": 68.49
+   },
+   "LSTM": {
+    "acc": 49.0,
+    "prec": 46.09,
+    "rec": 36.81,
+    "f1": 40.93,
+    "auc": 48.86
+   },
+   "WaveTCN": {
+    "acc": 68.5,
+    "prec": 69.88,
+    "rec": 60.42,
+    "f1": 64.8,
+    "auc": 73.22
+   },
+   "1D-CNN": {
+    "acc": 67.33,
+    "prec": 66.08,
+    "rec": 65.62,
+    "f1": 65.85,
+    "auc": 72.48
+   }
+  }
+ },
+ "ablation": {
+  "full": {
+   "acc": 87.67,
+   "prec": 91.93,
+   "rec": 83.71,
+   "f1": 87.63,
+   "auc": 94.68
+  },
+  "no_se": {
+   "acc": 85.83,
+   "prec": 87.75,
+   "rec": 84.66,
+   "f1": 86.18,
+   "auc": 93.89
+  },
+  "no_res": {
+   "acc": 85.17,
+   "prec": 90.0,
+   "rec": 80.51,
+   "f1": 84.99,
+   "auc": 93.71
+  },
+  "no_cwt": {
+   "acc": 86.33,
+   "prec": 85.32,
+   "rec": 89.14,
+   "f1": 87.19,
+   "auc": 93.35
+  },
+  "cwt_rf": {
+   "acc": 87.17,
+   "prec": 89.86,
+   "rec": 84.98,
+   "f1": 87.36,
+   "auc": 94.26
+  },
+  "J8": {
+   "acc": 81.17,
+   "prec": 83.33,
+   "rec": 79.87,
+   "f1": 81.57,
+   "auc": 89.92
+  },
+  "J16": {
+   "acc": 83.33,
+   "prec": 87.63,
+   "rec": 79.23,
+   "f1": 83.22,
+   "auc": 92.43
+  },
+  "L2": {
+   "acc": 86.17,
+   "prec": 91.37,
+   "rec": 81.15,
+   "f1": 85.96,
+   "auc": 94.38
+  },
+  "L3": {
+   "acc": 86.33,
+   "prec": 85.54,
+   "rec": 88.82,
+   "f1": 87.15,
+   "auc": 93.38
+  },
+  "L6": {
+   "acc": 85.83,
+   "prec": 87.5,
+   "rec": 84.98,
+   "f1": 86.22,
+   "auc": 93.38
+  }
+ },
+ "summary": {
+  "datasets": "regenerated bit-for-bit (all five main datasets and the ablation dataset)",
+  "classical_baselines": "30 of 30 metric sets identical (6 models x 5 lengths)",
+  "deep_and_ablation": "25 of 28 metric sets identical",
+  "differences": [
+   "WaveTCN N=128: paper 86.67, re-run 85.83",
+   "WaveTCN N=256: paper 93.83, re-run 93.0",
+   "WaveTCN N=512: paper 98.33, re-run 97.67"
+  ],
+  "note": "The published runs used an earlier PyTorch 2.x release on one CPU core. The differences most likely come from floating-point changes between library versions; WaveTCN remained the most accurate model at every stream length in the re-run."
+ },
+ "environment": {
+  "python": "3.13.18",
+  "torch": "2.15.0+cu132",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.1",
+  "PyWavelets": "1.10.0 (pip distribution; this build reports 1.8.0 in pywt.__version__)",
+  "device": "CPU, 1 thread",
+  "date": "2026-12-02"
+ }
+}
